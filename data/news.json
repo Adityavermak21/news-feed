@@ -1,0 +1,114 @@
+{
+  "articles": [
+    {
+      "id": 1,
+      "slug": "budget-2024-major-reforms-announced",
+      "title": "Budget 2024: Major Economic Reforms Announced",
+      "summary": "Government unveils comprehensive economic reforms with focus on infrastructure and digital economy",
+      "category": "Politics",
+      "date": "2024-11-28",
+      "author": "Rajesh Kumar",
+      "image": "https://images.unsplash.com/photo-1604357209793-fca5dca89f97?w=800&h=500&fit=crop",
+      "content": "The Government of India has announced a groundbreaking budget for 2024-25, focusing on sustainable economic growth and digital transformation. The budget allocates ₹500 crores for startup ecosystem development and ₹1 lakh crores for infrastructure projects across the nation.\n\nKey announcements include:\n• 25% reduction in corporate tax for MSMEs\n• Enhanced incentives for renewable energy sector\n• Major investment in rural digital infrastructure\n• Skill development programs for 1 million youth\n\nChief Economic Advisor stated that these measures will boost GDP growth to 7.5% in the coming fiscal year. The budget also includes tax benefits for electric vehicle manufacturers, aiming to make India a global EV hub by 2030.\n\nIndustry experts have largely welcomed the budget, calling it 'progressive' and 'future-focused'. Finance Minister emphasized that the focus is on inclusive growth that benefits all sections of society."
+    },
+    {
+      "id": 2,
+      "slug": "india-wins-cricket-world-cup-final",
+      "title": "India Clinches Historic Cricket Victory",
+      "summary": "Team India defeats West Indies in thrilling World Cup final match",
+      "category": "Sports",
+      "date": "2024-11-27",
+      "author": "Vikram Singh",
+      "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800&h=500&fit=crop",
+      "content": "In a nail-biting encounter at the MCG, India has won the ICC Cricket World Cup title after 12 years, defeating West Indies by 8 wickets in a spectacular final. The Indian batting lineup demonstrated exceptional form, with opening batsmen adding 147 runs for the first wicket.\n\nMatch Highlights:\n• India successfully chased 285 runs in 47 overs\n• Virat Kohli scored unbeaten 89 runs\n• Pace bowler Jasprit Bumrah took 4 wickets for 31 runs\n• Skipper Rohit Sharma lifted the trophy for the second time\n\nThe victory sparked massive celebrations across India, with fans thronging the streets. PM Modi congratulated the team for bringing glory to the nation. This win is expected to boost cricket's popularity further and provide momentum for the upcoming Test series in Australia."
+    },
+    {
+      "id": 3,
+      "slug": "bollywood-blockbuster-breaks-box-office-records",
+      "title": "Bollywood Blockbuster Shatters Box Office Records",
+      "summary": "New Hindi film crosses ₹500 crore mark in just 10 days",
+      "category": "Entertainment",
+      "date": "2024-11-26",
+      "author": "Priya Sharma",
+      "image": "https://images.unsplash.com/photo-1489749798305-4fea3ba63d60?w=800&h=500&fit=crop",
+      "content": "The latest Bollywood release has created a new record by crossing ₹500 crores at the domestic box office in just 10 days. The film, directed by acclaimed filmmaker Nitesh Tiwari, has resonated with audiences across all age groups and regions.\n\nBox Office Performance:\n• First week collection: ₹320 crores\n• Second weekend: ₹180 crores\n• International markets: ₹80 crores\n• OTT rights: Pre-sold for ₹100 crores\n\nThe film's success is attributed to its unique storyline, strong performances by the lead actors, and excellent music by renowned composer AR Rahman. Trade analysts predict the film could become the highest-grossing Hindi film of all time by the end of its theatrical run.\n\nProducers have announced plans for a sequel, while major OTT platforms are competing for streaming rights. The movie's music album has already become the most-streamed Hindi album on music streaming platforms."
+    },
+    {
+      "id": 4,
+      "slug": "tech-giant-launches-ai-powered-smartphone",
+      "title": "Tech Giant Unveils AI-Powered Smartphone",
+      "summary": "Revolutionary AI features promise to transform mobile experience",
+      "category": "Technology",
+      "date": "2024-11-25",
+      "author": "Arjun Patel",
+      "image": "https://images.unsplash.com/photo-1511707267537-b85faf00021e?w=800&h=500&fit=crop",
+      "content": "A leading technology company has unveiled its latest flagship smartphone with groundbreaking AI capabilities. The device features an advanced neural processor that performs on-device AI computations without requiring cloud connectivity.\n\nKey Features:\n• AI-powered camera with real-time object recognition\n• Adaptive battery management using machine learning\n• Voice assistant with 45 Indian language support\n• Real-time translation in 100+ languages\n• Advanced health monitoring with AI predictions\n\nThe smartphone will be available in four variants with prices ranging from ₹45,000 to ₹125,000. Pre-orders begin next week, with deliveries scheduled for December 15.\n\nTechnology experts believe this launch marks a paradigm shift in smartphone capabilities. The device's ability to process complex AI tasks locally on the device addresses privacy concerns and reduces latency. Early reviews praise the device's performance, camera quality, and battery life."
+    },
+    {
+      "id": 5,
+      "slug": "medical-breakthrough-new-treatment-discovered",
+      "title": "Medical Breakthrough: New Cancer Treatment Discovered",
+      "summary": "Indian researchers develop innovative immunotherapy approach",
+      "category": "Health",
+      "date": "2024-11-24",
+      "author": "Dr. Meera Nair",
+      "image": "https://images.unsplash.com/photo-1576091160550-112173f7f869?w=800&h=500&fit=crop",
+      "content": "Researchers at a leading Indian medical institute have developed a breakthrough immunotherapy treatment for certain types of cancer. The new approach combines CAR-T cell therapy with targeted drugs, showing 85% success rate in clinical trials.\n\nTreatment Details:\n• 18-month clinical trial completed on 200 patients\n• 85% complete remission in stage 2-3 cancer patients\n• Significantly fewer side effects compared to traditional chemotherapy\n• Treatment duration: 6 weeks instead of 6 months\n\nThe researchers will present their findings at the International Cancer Conference next month. The treatment is expected to receive regulatory approval within 18 months.\n\nGovernment has announced a ₹50 crore research grant to scale up the treatment and make it accessible to economically weaker sections. WHO has expressed interest in incorporating this treatment into global cancer care protocols. Doctors worldwide are calling this a potential game-changer in cancer treatment."
+    },
+    {
+      "id": 6,
+      "slug": "environmental-initiative-plastic-ban-expansion",
+      "title": "Government Expands Plastic Ban Across Industries",
+      "summary": "Single-use plastic prohibited in manufacturing and packaging sectors",
+      "category": "Environment",
+      "date": "2024-11-23",
+      "author": "Sunita Desai",
+      "image": "https://images.unsplash.com/photo-1559027615-cd2628902d4a?w=800&h=500&fit=crop",
+      "content": "The government has announced an expanded plastic ban affecting manufacturing and packaging industries starting December 1, 2024. The move aims to reduce plastic waste by 40% over the next five years.\n\nPlastic Ban Details:\n• Single-use plastic bags completely banned\n• Plastic packaging restricted in food and beverage industry\n• Manufacturing companies must adopt eco-friendly alternatives\n• Fine of ₹10,000 per violation\n• Exemptions for medical and pharmaceutical sectors\n\nEnvironmental organizations have praised the decision, calling it essential for protecting marine ecosystems. However, industries have raised concerns about implementation challenges and increased costs.\n\nThe government has announced a ₹500 crore support scheme to help industries transition to biodegradable alternatives. Companies investing in alternative packaging will receive tax benefits and subsidized loans. Several major companies have already committed to eliminating plastic packaging by 2025."
+    },
+    {
+      "id": 7,
+      "slug": "education-reform-new-curriculum-introduced",
+      "title": "Education Reform: New Curriculum Prioritizes Skills",
+      "summary": "National Education Policy 2.0 introduces practical skills focus",
+      "category": "Education",
+      "date": "2024-11-22",
+      "author": "Rohit Verma",
+      "image": "https://images.unsplash.com/photo-1523050854328-c9b2b76b2e6e?w=800&h=500&fit=crop",
+      "content": "The Ministry of Education has introduced a comprehensive curriculum overhaul focusing on practical skills and entrepreneurship alongside academic excellence. The new framework will be implemented in all schools starting from the 2025-26 academic year.\n\nCurriculum Highlights:\n• Integration of coding and AI literacy from class 6\n• Mandatory internship programs in class 11-12\n• Entrepreneurship clubs in every school\n• Industry mentorship for students\n• Focus on regional languages with English proficiency\n\nThe reform aims to bridge the gap between education and employment, reducing unemployment among graduates. Over 50,000 schools have already registered for the new curriculum.\n\nTeachers will undergo training programs, with ₹300 crores allocated for professional development. Educational technology companies are developing new platforms to support the curriculum implementation. Parents and educators largely support the reform, with 78% approving the changes in initial surveys."
+    },
+    {
+      "id": 8,
+      "slug": "real-estate-boom-metro-expansion-planned",
+      "title": "Real Estate Boom: Metro Cities Witness Rapid Growth",
+      "summary": "Urban centers attract record investment in residential projects",
+      "category": "Business",
+      "date": "2024-11-21",
+      "author": "Anil Kapoor",
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&h=500&fit=crop",
+      "content": "India's real estate sector is experiencing unprecedented growth, with metro cities witnessing massive investment influx. Commercial and residential projects worth ₹2.5 lakh crores are under development across major cities.\n\nMarket Overview:\n• Delhi NCR: ₹75,000 crore projects in pipeline\n• Mumbai: ₹60,000 crore new residential projects\n• Bangalore: ₹50,000 crore IT and commercial zones\n• Hyderabad: ₹45,000 crore infrastructure development\n• Average property price appreciation: 12% annually\n\nExperts attribute this boom to improved infrastructure, remote work flexibility, and increased foreign investment. NRI investors are particularly interested in premium residential segments.\n\nGovernment incentives including GST reduction and faster approvals have accelerated project launches. Real estate consultants predict this trend will continue, with property values expected to appreciate 15% annually over the next three years. However, affordable housing remains a challenge, with government emphasizing the need for more budget-friendly projects."
+    },
+    {
+      "id": 9,
+      "slug": "agriculture-technology-farmer-income-doubles",
+      "title": "Agriculture-Tech Initiative Doubles Farmer Income",
+      "summary": "IoT and AI integration revolutionizes farming practices",
+      "category": "Agriculture",
+      "date": "2024-11-20",
+      "author": "Farmer Harish",
+      "image": "https://images.unsplash.com/photo-1560493676-04071c5f467b?w=800&h=500&fit=crop",
+      "content": "A government-supported agriculture-technology initiative has successfully doubled farmer income in pilot regions. The project combines IoT sensors, AI-based crop management, and direct-to-consumer sales platforms.\n\nProject Results:\n• 10,000 farmers enrolled in pilot phase\n• Average income increase: 120% in 18 months\n• Reduced water consumption: 35%\n• Crop yield improvement: 40%\n• Reduced pesticide usage: 45%\n\nThe program provides farmers with real-time soil monitoring, weather predictions, and optimal crop management advice through mobile apps. Direct linkage with buyers eliminates middlemen, ensuring better prices.\n\nFarmers report significant improvement in quality of life with better income stability. The government plans to scale the initiative to 50,000 farmers by 2025. Technology partners are developing offline-compatible solutions for areas with poor connectivity. This model is being studied internationally as a potential solution for sustainable agriculture."
+    },
+    {
+      "id": 10,
+      "slug": "tourism-sector-recovery-hotels-fully-booked",
+      "title": "Tourism Sector Bounces Back with Record Bookings",
+      "summary": "Hotels and travel companies report highest occupancy rates",
+      "category": "Travel",
+      "date": "2024-11-19",
+      "author": "Priya Mehta",
+      "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&h=500&fit=crop",
+      "content": "India's tourism sector is witnessing a strong recovery with hotels reporting occupancy rates exceeding 90% and bookings extending into 2025. The revival is driven by increased domestic travel and growing international visitor arrivals.\n\nTourism Metrics:\n• Domestic travel bookings: 45% increase year-over-year\n• International tourist arrivals: Up 35% from last year\n• Hotel occupancy rates: 92% across major cities\n• Travel spending per tourist: ₹85,000 average\n• Projected tourism revenue: ₹2.8 lakh crores for 2024\n\nPopular destinations like Kerala, Goa, Rajasthan, and Kashmir are fully booked for the holiday season. New boutique hotels and resort chains are being established to meet demand.\n\nTravel companies report strong bookings for adventure tourism, heritage tours, and wellness retreats. Government initiatives promoting spiritual tourism and cultural heritage have contributed to the sector's growth. Employment in tourism has increased by 150,000 jobs. Travel industry experts predict sustained growth with opportunities for new entrepreneurs and small businesses."
+    }
+  ]
+}
